@@ -1,0 +1,18 @@
+CẬP NHẬT BÀI VIẾT TRỊ AN MỞ RỘNG
+
+Nguồn cập nhật: tệp DOCX do người dùng cung cấp trong cuộc trò chuyện.
+
+Nội dung thực hiện:
+- Thay nội dung bài viết HTML cũ bằng nội dung trích từ DOCX.
+- Giữ nguyên tiêu đề, dòng tác giả, sapo, các đề mục, toàn bộ đoạn văn, bảng số liệu, bảng 5 bài học và lời kết theo DOCX.
+- Trích nguyên 03 hình ảnh nhúng trong DOCX, không chỉnh sửa ảnh và giữ đúng thứ tự xuất hiện trong bài.
+- Ảnh thứ hai (image2.png), có chú thích “Công trường xây dựng Nhà máy Thủy điện Trị An mở rộng – nơi các mũi thi công đào hố móng, gia cố mái dốc và đổ bê tông diễn ra đồng thời sát công trình đang vận hành.”, được dùng làm ảnh đại diện (featured image) trên trang chủ và thẻ chia sẻ mạng xã hội.
+- Ảnh thứ nhất và thứ ba giữ nguyên vị trí trong nội dung bài viết.
+- Không bổ sung ngày đăng, tiểu sử tác giả, lời bình hoặc dữ kiện không có trong DOCX.
+
+Tệp cập nhật:
+- bai-viet-tri-an-mo-rong.html
+- index.html
+- assets/bai-viet/tri-an-mo-rong/image1.png
+- assets/bai-viet/tri-an-mo-rong/image2.png
+- assets/bai-viet/tri-an-mo-rong/image3.png

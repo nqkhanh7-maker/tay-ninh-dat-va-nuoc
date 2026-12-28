@@ -70,3 +70,9 @@ Danh mục này là tập hợp liên kết tham khảo, không phải cơ sở 
 ## Lịch và ngày giờ
 
 Website có trang `lich.html` hiển thị thời gian thực theo múi giờ `Asia/Ho_Chi_Minh` (UTC+7), lịch tháng dương và ngày âm Việt Nam tương ứng. Lịch âm được tính trên trình duyệt, không cần API hoặc máy chủ ngoài; hiện chưa tích hợp ngày lễ, sự kiện.
+
+
+## Bài viết
+
+- `bai-viet-tri-an-mo-rong.html`: bài viết Trị An mở rộng; nội dung và 03 hình ảnh được lấy từ tệp DOCX do tác giả cung cấp. Ảnh thứ hai được dùng làm ảnh đại diện trên trang chủ.
+- Ảnh bài viết: `assets/bai-viet/tri-an-mo-rong/image1.png`, `image2.png`, `image3.png`.
