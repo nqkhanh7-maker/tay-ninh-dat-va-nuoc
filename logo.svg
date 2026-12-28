@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" role="img" aria-labelledby="title desc">
+  <title id="title">Tây Ninh Đất và Nước</title>
+  <desc id="desc">Biểu tượng núi, mặt trời và những dòng nước kết hợp tên thương hiệu Tây Ninh Đất và Nước.</desc>
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#36B8D1"/><stop offset="1" stop-color="#0876B9"/></linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#37A66B"/><stop offset="1" stop-color="#08764D"/></linearGradient>
+  </defs>
+  <g transform="translate(12 10)">
+    <circle cx="90" cy="50" r="25" fill="#E9B949"/>
+    <path d="M14 102 L64 42 L88 69 L117 28 L164 101 Z" fill="#173D53"/>
+    <path d="M49 102 L88 69 L101 82 L117 62 L145 102 Z" fill="#F4F8F7" opacity=".96"/>
+    <path d="M10 119 C43 98 65 100 91 116 C116 132 140 130 171 109" fill="none" stroke="url(#water)" stroke-width="13" stroke-linecap="round"/>
+    <path d="M7 139 C39 119 65 119 91 134 C117 149 145 148 174 128" fill="none" stroke="#36B8D1" stroke-width="9" stroke-linecap="round"/>
+    <path d="M40 154 C68 143 91 145 111 155 C130 165 149 162 166 153" fill="none" stroke="#75C8B0" stroke-width="6" stroke-linecap="round"/>
+    <path d="M142 97 C152 84 165 84 171 96 C163 105 151 107 142 97 Z" fill="url(#leaf)"/>
+  </g>
+  <g font-family="Arial, 'DejaVu Sans', sans-serif">
+    <text x="215" y="76" fill="#173D53" font-size="44" font-weight="800" letter-spacing="1.5">TÂY NINH</text>
+    <text x="215" y="128" fill="#08764D" font-size="43" font-weight="800" letter-spacing=".2">ĐẤT VÀ NƯỚC</text>
+    <text x="217" y="163" fill="#244E6A" font-size="20" font-weight="600" font-style="italic">Khám phá vùng đất – Kết nối nguồn nước</text>
+  </g>
+</svg>

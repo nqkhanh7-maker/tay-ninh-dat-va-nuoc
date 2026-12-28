@@ -1,0 +1,30 @@
+TÂY NINH ĐẤT VÀ NƯỚC – TỪ ĐIỂN DỮ LIỆU BẢN ĐỒ (BẢN THỬ NGHIỆM)
+
+1. Mã đối tượng
+- id / Mã đối tượng: mã kỹ thuật KML-xxxx được tạo khi chuyển đổi dữ liệu; không phải mã tài sản hoặc mã quản lý chính thức.
+
+2. Thuộc tính lấy trực tiếp từ KML
+- name: tên đối tượng trong KML.
+- description: mô tả trong KML (nếu có).
+- source_group: thư mục nhóm cấp cao của KML.
+- folder_path: toàn bộ đường dẫn thư mục trong KML.
+- geometry_type / geometry: loại hình học và tọa độ.
+- style_url: tham chiếu kiểu hiển thị (nếu có).
+
+3. Thuộc tính hỗ trợ biên tập do hệ thống tạo
+- category_suggested: nhóm nhận dạng gợi ý từ cụm từ mở đầu tên hoặc một số thư mục cuối; phải rà soát.
+- category_basis: nêu rõ căn cứ tên hay thư mục; ký hiệu viết tắt được giữ nguyên, không tự giải nghĩa.
+- category_method: cách hệ thống đề xuất nhóm.
+- category_validation: trạng thái xác minh; hiện tất cả là “Chưa đối chiếu độc lập”.
+- branch_folder: nhánh thư mục cấp dưới đầu tiên sau nhóm nguồn, bỏ qua thư mục chứa tệp KMZ. Dùng để điều hướng các mục cùng nhánh; không phải quan hệ kỹ thuật.
+- parent_folder_path: đường dẫn thư mục cha ngay trước thư mục chứa đối tượng.
+
+4. Những trường chưa được cung cấp
+Địa bàn hành chính, đơn vị quản lý, mã quản lý chính thức, quy mô/chiều dài, nhiệm vụ, năm xây dựng/sửa chữa, tình trạng khai thác và ảnh thực tế cần được bổ sung từ nguồn hợp pháp, có thể kiểm chứng.
+
+5. Nguyên tắc rà soát
+- Không suy ra quan hệ thủy lực chỉ từ việc các mục nằm cùng nhánh thư mục.
+- Không gộp các đối tượng trùng tên khi chưa xác minh mã, vị trí và hồ sơ.
+- Không mở rộng chữ viết tắt khi chưa có bảng giải nghĩa hoặc tài liệu xác nhận.
+- Không công khai dữ liệu nội bộ/nhạy cảm hoặc dữ liệu chưa được phép công khai.
+- Ghi nguồn, ngày xác minh và người rà soát cho từng trường được bổ sung.

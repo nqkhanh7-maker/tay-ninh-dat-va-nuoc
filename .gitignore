@@ -1,0 +1,29 @@
+# Local/private source data and backups
+*.kml
+*.kmz
+*.zip
+*.bak
+*.backup
+*backup*.html
+
+# Local administration (not part of public GitHub Pages site)
+quan-tri-du-lieu.html
+*.bat
+*.ps1
+local-admin/
+backups/
+
+# Secrets and environment settings
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# OS/editor/runtime files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+node_modules/
