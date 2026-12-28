@@ -49,3 +49,9 @@ Repository này chưa kèm giấy phép mở. Không mặc nhiên hiểu rằng 
 ## Liên hệ
 
 Email góp ý và bổ sung thông tin: **nqkhanh7@gmail.com**.
+
+## Văn bản pháp luật công khai
+
+Danh mục tra cứu văn bản pháp luật về thủy lợi được trình bày tại [`van-ban-phap-luat.html`](van-ban-phap-luat.html), gồm Luật Thủy lợi, các nghị định và thông tư liên quan. Mỗi mục có liên kết tới bản PDF trên `datafiles.chinhphu.vn` và trang thông tin văn bản trên Cổng Thông tin điện tử Chính phủ.
+
+Danh mục này là tập hợp liên kết tham khảo, không phải cơ sở dữ liệu pháp luật hợp nhất. Người sử dụng cần kiểm tra tình trạng hiệu lực, văn bản sửa đổi, bổ sung hoặc thay thế tại thời điểm áp dụng.

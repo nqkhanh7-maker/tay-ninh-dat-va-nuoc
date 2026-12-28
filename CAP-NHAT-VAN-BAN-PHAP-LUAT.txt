@@ -1,0 +1,21 @@
+CAP NHAT: VAN BAN PHAP LUAT CONG KHAI
+
+1. Trang moi: van-ban-phap-luat.html
+   - Gom 07 van ban theo nhom Luat, Nghi dinh, Thong tu.
+   - Moi van ban co nut tai PDF tu datafiles.chinhphu.vn va lien ket trang thong tin van ban tren cong thong tin Chinh phu.
+   - Co chuc nang tim kiem theo so hieu va ten van ban, ho tro tu khoa khong dau.
+
+2. Trang chu index.html:
+   - Them muc Van ban phap luat tren thanh dieu huong.
+   - Them lien ket tai khoan muc Van ban phap luat cong khai trong Thu vien tai lieu.
+
+3. Luu y:
+   - Nghi dinh 114/2018/ND-CP duoc ghi chu da duoc sua doi, bo sung boi Nghi dinh 402/2026/ND-CP.
+   - Danh muc chi la cong cu lien ket tra cuu, khong phai van ban hop nhat hay xac nhan day du tinh trang hieu luc.
+   - Kiem tra tinh trang hieu luc va van ban lien quan tai thoi diem ap dung.
+
+4. Dua len GitHub:
+   - Giai nen goi cap nhat.
+   - Sao chep toan bo noi dung thu muc tay-ninh-dat-va-nuoc-github vao repository local.
+   - Ghi de index.html va them van-ban-phap-luat.html.
+   - Commit va Push origin.
