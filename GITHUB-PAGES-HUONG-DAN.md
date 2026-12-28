@@ -44,3 +44,8 @@
 GitHub Pages chỉ phục vụ website tĩnh; trang quản trị cục bộ hiện tại không tự đồng bộ dữ liệu giữa người dùng và không có xác thực máy chủ. Không đưa trang quản trị cục bộ lên Pages như một hệ thống quản trị trực tuyến.
 
 GitHub nêu rõ Pages không được thiết kế như dịch vụ hosting miễn phí để vận hành website kinh doanh trực tuyến, thương mại điện tử hoặc SaaS. Nếu website được mở rộng thành hoạt động kinh doanh/kiếm tiền, cần rà soát điều khoản GitHub và cân nhắc hosting phù hợp thay vì mặc nhiên dùng GitHub Pages lâu dài.
+
+
+## Cấu hình nhãn địa danh trên bản đồ
+
+Website có thể hiển thị tên xã/phường từ GeoJSON ranh giới. Để hiển thị thêm tên đường, sông, rạch và địa danh trên nền ảnh vệ tinh, cần CARTO Basemap API key. Tạo key tại https://carto.com/basemaps/apikey/, giới hạn key theo domain GitHub Pages (ví dụ `username.github.io`), rồi đặt key vào `config.js` trong trường `CARTO_API_KEY`. Key được dùng ở phía trình duyệt nên có thể xem công khai; không coi đây là bí mật. Giữ attribution © OpenStreetMap contributors, © CARTO. Xem `HUONG-DAN-NHAN-DIA-DANH.md`.

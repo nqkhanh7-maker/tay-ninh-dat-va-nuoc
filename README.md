@@ -8,7 +8,9 @@ Website thông tin độc lập về bản đồ công trình thủy lợi, ki�
 
 - `index.html`: trang chủ.
 - `gioi-thieu.html`: giới thiệu mục đích, nội dung, nguyên tắc thông tin và email liên hệ.
-- `ban-do-cong-trinh.html`: bản đồ tra cứu, GPS và tìm công trình lân cận.
+- `ban-do-cong-trinh.html`: bản đồ tra cứu, GPS, tìm công trình lân cận, nhãn xã/phường và lớp địa danh/đường sá.
+- `config.js`: cấu hình công khai; đặt CARTO Basemap API key đã giới hạn domain để tất cả khách truy cập thấy địa danh nền.
+- `HUONG-DAN-NHAN-DIA-DANH.md`: hướng dẫn bật nhãn xã/phường và địa danh.
 - `chi-tiet-cong-trinh.html`: trang hồ sơ chi tiết đối tượng.
 - `brand-guide.html`: hướng dẫn nhận diện thương hiệu.
 - `data/cong-trinh-thuy-loi.geojson`: bản dữ liệu không gian đã được chủ dự án cho phép công khai.
