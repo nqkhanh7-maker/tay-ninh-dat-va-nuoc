@@ -6,7 +6,9 @@ Website thông tin độc lập về bản đồ công trình thủy lợi, ki�
 
 ## Nội dung trong repository
 
-- `index.html`: trang chủ.
+- `index.html`: trang chủ, hiển thị đồng hồ giờ Việt Nam và ngày âm lịch hiện tại.
+- `lich.html`: lịch tháng dương lịch, đồng hồ thời gian thực và ngày âm lịch Việt Nam (UTC+7).
+- `assets/lunar-calendar.js`: thuật toán chuyển đổi ngày dương sang ngày âm Việt Nam, chạy hoàn toàn trên trình duyệt.
 - `gioi-thieu.html`: giới thiệu mục đích, nội dung, nguyên tắc thông tin và email liên hệ.
 - `ban-do-cong-trinh.html`: bản đồ tra cứu, GPS, tìm công trình lân cận, nhãn xã/phường và lớp địa danh/đường sá.
 - `config.js`: cấu hình công khai; đặt CARTO Basemap API key đã giới hạn domain để tất cả khách truy cập thấy địa danh nền.
@@ -64,3 +66,7 @@ Danh mục này là tập hợp liên kết tham khảo, không phải cơ sở 
 ## Bài viết đã đăng
 
 - [Từ đại công trường Thủy điện Trị An mở rộng đến bài toán chuẩn bị đầu tư các công trình thủy lợi cấp bách tại Tây Ninh](bai-viet-tri-an-mo-rong.html) – Nguyễn Quốc Khánh, năm 2026.
+
+## Lịch và ngày giờ
+
+Website có trang `lich.html` hiển thị thời gian thực theo múi giờ `Asia/Ho_Chi_Minh` (UTC+7), lịch tháng dương và ngày âm Việt Nam tương ứng. Lịch âm được tính trên trình duyệt, không cần API hoặc máy chủ ngoài; hiện chưa tích hợp ngày lễ, sự kiện.

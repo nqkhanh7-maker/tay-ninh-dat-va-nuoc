@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lịch dương, lịch âm Việt Nam và đồng hồ giờ Việt Nam của Tây Ninh Đất và Nước.">
+<title>Lịch âm dương và ngày giờ | Tây Ninh Đất và Nước</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#143b58;--navy2:#0b527d;--blue:#087fb5;--teal:#42b6bd;--green:#197a55;--ink:#19364c;--muted:#637b8a;--line:#dce8ef;--pale:#edf7fb;--white:#fff;--shadow:0 12px 32px rgba(17,61,88,.10);--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Roboto,Arial,sans-serif;color:var(--ink);background:#f5f9fb;line-height:1.55}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+.topbar{background:#fff;border-bottom:1px solid var(--line)}.top-inner{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand-lockup{display:inline-flex;align-items:center;gap:11px;min-width:0;text-decoration:none!important}.brand-symbol{width:58px;height:58px;object-fit:contain;flex:0 0 58px}.brand-copy{display:flex;flex-direction:column;line-height:1.02;font-family:Roboto,Arial,sans-serif}.brand-top{font-size:15px;font-weight:800;letter-spacing:.075em;color:#173d53;line-height:1.15}.brand-main{font-size:clamp(21px,2.35vw,30px);font-weight:900;color:#08764d;letter-spacing:.005em;white-space:nowrap;line-height:1.05}.brand-tagline{margin-top:4px;color:#244e6a;font-size:10px;font-weight:600;line-height:1.2}.top-note{text-align:right;color:var(--muted);font-size:12px}.top-note strong{display:block;color:var(--navy);font-size:13px}
+.nav{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 4px 16px #092b4433}.nav-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px 7px;padding:7px 0;overflow:visible}.nav a{display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:normal;line-height:1.25;padding:9px 11px;min-height:36px;border-radius:9px;font-size:12px;font-weight:700;color:#eaf4f8}.nav a:hover,.nav a.active{background:#087eb7}
+.hero{background:linear-gradient(112deg,#eaf7fc 0%,#d2edf6 48%,#a7d8e4 100%);padding:35px 0 29px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:var(--green);font-weight:900}.hero h1{margin:7px 0 6px;color:var(--navy);font-size:clamp(28px,4vw,42px);line-height:1.12}.hero p{margin:0;color:#34576c;max-width:780px;font-size:15px}
+.page{padding:24px 0 48px}.clock-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;margin-bottom:18px}.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 6px 22px #143b5810}.clock-panel{padding:22px 24px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px;background:linear-gradient(135deg,#fff,#f0f8fb)}.panel-kicker{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:900}.clock-time{font-size:clamp(38px,6vw,56px);line-height:1;font-weight:900;letter-spacing:.02em;color:var(--navy);font-variant-numeric:tabular-nums;margin:7px 0}.clock-timezone{font-size:11px;color:var(--muted)}.date-block{text-align:right}.date-solar{font-size:16px;font-weight:800;color:var(--navy)}.date-lunar{margin-top:7px;font-size:14px;font-weight:700;color:var(--green)}.date-note{font-size:11px;color:var(--muted);margin-top:5px}.today-badge{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:#e6f5ef;color:#176d52;font-size:11px;font-weight:800;margin-top:10px}
+.calendar-panel{padding:20px}.calendar-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}.calendar-title{font-size:22px;font-weight:900;color:var(--navy);margin:0}.calendar-controls{display:flex;align-items:center;gap:7px}.cal-btn{border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:10px;padding:8px 11px;min-height:38px;font-size:12px;font-weight:800;cursor:pointer}.cal-btn:hover{background:var(--pale);border-color:#9bc9da}.cal-btn.primary{background:var(--navy2);border-color:var(--navy2);color:#fff}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}.weekday{padding:8px 4px;text-align:center;font-size:11px;font-weight:900;color:var(--muted);text-transform:uppercase}.day-cell,.day-empty{min-height:72px;border-radius:12px}.day-cell{position:relative;border:1px solid #e4edf2;background:#fff;padding:8px 7px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:4px;text-align:left;cursor:pointer;color:var(--ink);transition:.15s}.day-cell:hover{border-color:#7bbbd3;background:#f5fbfd}.day-cell.today{border:2px solid var(--blue);background:#eff9fd;padding:7px 6px}.day-cell.selected{background:#e5f4ec;border-color:#70b99a;box-shadow:inset 0 0 0 1px #70b99a}.day-number{font-size:18px;font-weight:900;color:var(--navy);line-height:1.1}.lunar-number{font-size:10px;color:var(--muted);font-weight:700}.day-cell.lunar-start .lunar-number{color:var(--green);font-weight:900}.day-empty{background:transparent}.calendar-legend{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:13px;color:var(--muted);font-size:11px}.legend-item{display:inline-flex;align-items:center;gap:6px}.legend-dot{width:9px;height:9px;border-radius:50%;display:inline-block;background:var(--blue)}.legend-dot.lunar{background:var(--green)}
+.selected-panel{margin-top:16px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#f8fbfc;border:1px solid var(--line);border-radius:14px}.selected-panel h2{font-size:15px;margin:0 0 4px;color:var(--navy)}.selected-panel p{margin:0;color:var(--muted);font-size:12px}.selected-lunar{font-size:15px;font-weight:900;color:var(--green);text-align:right}.calendar-note{margin-top:16px;padding:13px 15px;background:#fff8e8;border:1px solid #f0e0b5;color:#6b592b;border-radius:12px;font-size:11px;line-height:1.5}.footer{background:#123851;color:#dcecf2;padding:22px 0;margin-top:12px}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.footer p{margin:0;font-size:11px;color:#c3d8e2}.footer a{font-size:12px;color:#bde8ea;font-weight:800}
+@media(max-width:760px){.nav-inner>a{flex:1 1 calc(50% - 8px);font-size:12px;padding:9px 7px}.clock-grid{grid-template-columns:1fr}.clock-panel{grid-template-columns:1fr}.date-block{text-align:left}.date-lunar{font-size:13px}}
+@media(max-width:520px){.wrap{width:calc(100% - 22px)}.top-inner{min-height:72px}.brand-symbol{width:48px;height:48px;flex-basis:48px}.brand-top{font-size:12px}.brand-main{font-size:clamp(17px,5vw,22px)}.brand-tagline{font-size:9px}.top-note{display:none}.hero{padding:28px 0 23px}.clock-panel{padding:18px}.calendar-panel{padding:13px}.calendar-head{align-items:flex-start;flex-direction:column}.calendar-title{font-size:20px}.calendar-controls{width:100%}.cal-btn{flex:1}.calendar-grid{gap:4px}.weekday{font-size:10px;padding:6px 1px}.day-cell,.day-empty{min-height:58px;border-radius:9px}.day-cell{padding:6px 4px}.day-cell.today{padding:5px 3px}.day-number{font-size:16px}.lunar-number{font-size:9px}.selected-panel{display:block}.selected-lunar{text-align:left;margin-top:7px}.nav-inner>a{flex:1 1 calc(50% - 8px)}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap top-inner"><a class="brand-lockup" href="index.html" aria-label="Tây Ninh Đất và Nước"><img class="brand-symbol" src="icon.svg" alt=""><span class="brand-copy"><span class="brand-top">TÂY NINH</span><strong class="brand-main">ĐẤT VÀ NƯỚC</strong><small class="brand-tagline">Khám phá vùng đất – Kết nối nguồn nước</small></span></a><div class="top-note"><strong>Không gian thông tin độc lập</strong>Lịch dương · Lịch âm Việt Nam · Giờ Việt Nam</div></div></header>
+<nav class="nav"><div class="wrap nav-inner"><a href="index.html">⌂ Trang chủ</a><a href="ban-do-cong-trinh.html">⌖ Bản đồ công trình</a><a href="index.html#kien-thuc">▤ Kiến thức thủy lợi</a><a href="index.html#xay-dung">⚒ Xây dựng và bảo trì</a><a href="index.html#tay-ninh">⌁ Khám phá Tây Ninh</a><a href="index.html#tai-lieu">▣ Thư viện tài liệu</a><a href="van-ban-phap-luat.html">⚖ Văn bản pháp luật</a><a class="active" href="lich.html" aria-current="page">◷ Lịch âm dương</a><a href="gioi-thieu.html">Giới thiệu</a></div></nav>
+<section class="hero"><div class="wrap"><span class="eyebrow">Tiện ích thời gian</span><h1>Lịch và ngày giờ Việt Nam</h1><p>Theo dõi ngày giờ hiện tại tại Việt Nam, xem lịch dương và ngày âm lịch tương ứng theo múi giờ UTC+7.</p></div></section>
+<main class="page"><div class="wrap">
+  <section class="clock-grid" aria-label="Thời gian hiện tại">
+    <div class="panel clock-panel"><div><div class="panel-kicker">Giờ Việt Nam hiện tại</div><div class="clock-time" id="liveTime" aria-live="off">--:--:--</div><div class="clock-timezone">Múi giờ Asia/Ho_Chi_Minh · UTC+7</div><div class="today-badge">● Thời gian thực</div></div><div class="date-block"><div class="panel-kicker">Ngày dương lịch</div><div class="date-solar" id="todaySolar">Đang cập nhật…</div><div class="date-note">Lịch Gregorian</div><div class="date-lunar" id="todayLunar">Đang tính ngày âm…</div><div class="date-note">Lịch âm Việt Nam</div></div></div>
+    <div class="panel clock-panel"><div><div class="panel-kicker">Thông tin hôm nay</div><div class="date-solar" id="todayWeekday">—</div><div class="date-lunar" id="todayLunarShort">—</div><div class="date-note">Ngày âm được tính theo múi giờ Việt Nam (UTC+7).</div></div><div class="date-block"><div class="panel-kicker">Năm âm lịch</div><div class="clock-time" style="font-size:clamp(26px,4vw,38px)" id="lunarYearCanChi">—</div><div class="date-note">Can Chi của năm âm lịch</div></div></div>
+  </section>
+  <section class="panel calendar-panel" aria-label="Lịch tháng">
+    <div class="calendar-head"><div><div class="panel-kicker">Lịch tháng</div><h2 class="calendar-title" id="monthTitle">—</h2></div><div class="calendar-controls"><button class="cal-btn" type="button" id="prevMonth" aria-label="Tháng trước">← Tháng trước</button><button class="cal-btn primary" type="button" id="goToday">Hôm nay</button><button class="cal-btn" type="button" id="nextMonth" aria-label="Tháng sau">Tháng sau →</button></div></div>
+    <div class="calendar-grid" id="calendarGrid" role="grid" aria-label="Các ngày trong tháng"></div>
+    <div class="calendar-legend"><span class="legend-item"><i class="legend-dot"></i> Ngày dương lịch hiện tại</span><span class="legend-item"><i class="legend-dot lunar"></i> Ngày đầu tháng âm lịch</span><span class="legend-item">Số nhỏ: ngày/tháng âm lịch · N: tháng nhuận</span></div>
+    <div class="selected-panel" aria-live="polite"><div><h2 id="selectedSolar">Chọn một ngày trên lịch</h2><p id="selectedWeekday">Ngày dương lịch</p></div><div class="selected-lunar" id="selectedLunar">Ngày âm lịch</div></div>
+    <div class="calendar-note"><strong>Lưu ý:</strong> Lịch âm được tính theo múi giờ Việt Nam (UTC+7), dựa trên thời điểm sóc và vị trí biểu kiến của Mặt Trời. Thông tin phục vụ tra cứu ngày tháng thông thường; không thay thế lịch chuyên dụng trong các trường hợp cần xác định thời điểm nghi lễ, thiên văn hoặc pháp lý. Trang này chưa tích hợp lịch nghỉ lễ và sự kiện.</div>
+  </section>
+</div></main>
+<footer class="footer"><div class="wrap footer-inner"><p>© Tây Ninh Đất và Nước · Khám phá vùng đất – Kết nối nguồn nước.</p><a href="index.html">← Trở về trang chủ</a></div></footer>
+<script src="assets/lunar-calendar.js"></script>
+<script>
+(function(){
+  'use strict';
+  const api=window.TNWNCalendar;
+  const $=(id)=>document.getElementById(id);
+  const weekdays=['Chủ nhật','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'];
+  let today=api.getVietnamDateParts(new Date());
+  let viewYear=today.year, viewMonth=today.month;
+  let selected={day:today.day,month:today.month,year:today.year};
+  let todayKey=[today.year,today.month,today.day].join('-');
+
+  function weekdayName(day,month,year){return weekdays[new Date(Date.UTC(year,month-1,day,12)).getUTCDay()];}
+  function fullSolar(day,month,year){return api.formatSolarLong(day,month,year);}
+  function lunarFor(day,month,year){return api.solarToLunar(day,month,year,7);}
+
+  function updateClock(){
+    const now=new Date();
+    $('liveTime').textContent=api.formatVietnamTime(now);
+    const p=api.getVietnamDateParts(now);
+    const key=[p.year,p.month,p.day].join('-');
+    if(key!==todayKey){
+      const wasFollowingToday=selected.year===today.year&&selected.month===today.month&&selected.day===today.day;
+      const wasViewingCurrentMonth=viewYear===today.year&&viewMonth===today.month;
+      today=p;todayKey=key;
+      if(wasViewingCurrentMonth){viewYear=p.year;viewMonth=p.month;if(wasFollowingToday)selected={day:p.day,month:p.month,year:p.year};}
+      renderCalendar();
+    }
+    const lunar=lunarFor(p.day,p.month,p.year);
+    $('todaySolar').textContent=fullSolar(p.day,p.month,p.year);
+    $('todayLunar').textContent=api.formatLunarDate(lunar,true);
+    $('todayWeekday').textContent=weekdayName(p.day,p.month,p.year);
+    $('todayLunarShort').textContent=api.formatLunarDate(lunar,true);
+    $('lunarYearCanChi').textContent=api.canChiYear(lunar.year);
+  }
+
+  function renderSelected(){
+    const l=lunarFor(selected.day,selected.month,selected.year);
+    $('selectedSolar').textContent=fullSolar(selected.day,selected.month,selected.year);
+    $('selectedWeekday').textContent='Dương lịch: '+String(selected.day).padStart(2,'0')+'/'+String(selected.month).padStart(2,'0')+'/'+selected.year;
+    $('selectedLunar').textContent=api.formatLunarDate(l,true);
+  }
+
+  function renderCalendar(){
+    $('monthTitle').textContent='Tháng '+viewMonth+' năm '+viewYear;
+    const grid=$('calendarGrid');
+    const labels=['Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy','Chủ nhật'];
+    grid.innerHTML='';
+    labels.forEach(label=>{const el=document.createElement('div');el.className='weekday';el.setAttribute('role','columnheader');el.textContent=label;grid.appendChild(el)});
+    const firstWeekday=(new Date(Date.UTC(viewYear,viewMonth-1,1,12)).getUTCDay()+6)%7;
+    const daysInMonth=new Date(Date.UTC(viewYear,viewMonth,0,12)).getUTCDate();
+    const totalCells=Math.ceil((firstWeekday+daysInMonth)/7)*7;
+    for(let i=0;i<totalCells;i++){
+      const day=i-firstWeekday+1;
+      if(day<1||day>daysInMonth){const blank=document.createElement('div');blank.className='day-empty';blank.setAttribute('aria-hidden','true');grid.appendChild(blank);continue;}
+      const lunar=lunarFor(day,viewMonth,viewYear);
+      const isToday=viewYear===today.year&&viewMonth===today.month&&day===today.day;
+      const isSelected=viewYear===selected.year&&viewMonth===selected.month&&day===selected.day;
+      const btn=document.createElement('button');
+      btn.type='button';btn.className='day-cell'+(isToday?' today':'')+(isSelected?' selected':'')+(lunar.day===1?' lunar-start':'');
+      btn.setAttribute('role','gridcell');
+      btn.setAttribute('aria-label',fullSolar(day,viewMonth,viewYear)+', '+api.formatLunarDate(lunar,true));
+      btn.innerHTML='<span class="day-number">'+day+'</span><span class="lunar-number">'+lunar.day+'/'+lunar.month+(lunar.leap?'N':'')+'</span>';
+      btn.addEventListener('click',()=>{selected={day,month:viewMonth,year:viewYear};renderCalendar();renderSelected()});
+      grid.appendChild(btn);
+    }
+    renderSelected();
+  }
+
+  function changeMonth(delta){
+    const d=new Date(Date.UTC(viewYear,viewMonth-1+delta,1,12));
+    viewYear=d.getUTCFullYear();viewMonth=d.getUTCMonth()+1;
+    selected={day:1,month:viewMonth,year:viewYear};
+    renderCalendar();
+  }
+
+  $('prevMonth').addEventListener('click',()=>changeMonth(-1));
+  $('nextMonth').addEventListener('click',()=>changeMonth(1));
+  $('goToday').addEventListener('click',()=>{today=api.getVietnamDateParts(new Date());viewYear=today.year;viewMonth=today.month;selected={day:today.day,month:today.month,year:today.year};renderCalendar();updateClock()});
+  updateClock();renderCalendar();setInterval(updateClock,1000);
+})();
+</script>
+</body></html>

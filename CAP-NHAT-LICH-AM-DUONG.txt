@@ -1,0 +1,15 @@
+CẬP NHẬT CHỨC NĂNG LỊCH – TÂY NINH ĐẤT VÀ NƯỚC
+
+1. Bổ sung trang lich.html với đồng hồ thời gian thực theo múi giờ Asia/Ho_Chi_Minh (UTC+7).
+2. Hiển thị ngày dương, ngày âm Việt Nam, Can Chi của năm âm lịch.
+3. Bổ sung lịch tháng dương có nút chuyển tháng trước/sau, nút Hôm nay và chọn ngày để xem ngày âm tương ứng.
+4. Trang chủ có thanh tiện ích hiển thị giờ Việt Nam, ngày dương, ngày âm và liên kết mở lịch.
+5. Bổ sung liên kết Lịch âm dương vào thanh điều hướng các trang chính.
+6. Lịch âm tính hoàn toàn bằng JavaScript trên trình duyệt, không cần API hay backend; dùng múi giờ UTC+7.
+7. Chức năng ở phạm vi cơ bản: chưa có lịch sự kiện, ngày nghỉ lễ hoặc nhắc việc.
+
+CÁCH CẬP NHẬT GITHUB
+- Giải nén gói ZIP.
+- Sao chép toàn bộ nội dung vào thư mục repository, cho phép ghi đè tệp cũ.
+- Commit và Push lên nhánh main.
+- Kiểm tra GitHub Pages đã triển khai xong; tải lại trang bằng Ctrl+F5.
