@@ -14,7 +14,7 @@
     <path d="M40 154 C68 143 91 145 111 155 C130 165 149 162 166 153" fill="none" stroke="#75C8B0" stroke-width="6" stroke-linecap="round"/>
     <path d="M142 97 C152 84 165 84 171 96 C163 105 151 107 142 97 Z" fill="url(#leaf)"/>
   </g>
-  <g font-family="Arial, 'DejaVu Sans', sans-serif">
+  <g font-family="Roboto, Arial, sans-serif">
     <text x="215" y="76" fill="#173D53" font-size="44" font-weight="800" letter-spacing="1.5">TÂY NINH</text>
     <text x="215" y="128" fill="#08764D" font-size="43" font-weight="800" letter-spacing=".2">ĐẤT VÀ NƯỚC</text>
     <text x="217" y="163" fill="#244E6A" font-size="20" font-weight="600" font-style="italic">Khám phá vùng đất – Kết nối nguồn nước</text>

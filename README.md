@@ -55,3 +55,7 @@ Email góp ý và bổ sung thông tin: **nqkhanh7@gmail.com**.
 Danh mục tra cứu văn bản pháp luật về thủy lợi được trình bày tại [`van-ban-phap-luat.html`](van-ban-phap-luat.html), gồm Luật, nghị định, thông tư của Trung ương và các quyết định quy phạm pháp luật của tỉnh Tây Ninh. Văn bản Trung ương được liên kết tới PDF/trang thông tin trên Cổng Thông tin điện tử Chính phủ; văn bản của tỉnh được liên kết trực tiếp tới Công báo tỉnh Tây Ninh. Danh mục hiện có 12 văn bản, gồm 01 Luật, 05 Nghị định, 01 Thông tư, 04 Quyết định và 01 Nghị quyết của tỉnh Tây Ninh.
 
 Danh mục này là tập hợp liên kết tham khảo, không phải cơ sở dữ liệu pháp luật hợp nhất. Người sử dụng cần kiểm tra tình trạng hiệu lực, văn bản sửa đổi, bổ sung hoặc thay thế tại thời điểm áp dụng.
+
+## Cập nhật giao diện
+- Wordmark tiêu đề đầu trang dùng font Roboto, hiển thị chữ đầy đủ “TÂY NINH ĐẤT VÀ NƯỚC”.
+- Thanh điều hướng tự xuống dòng theo chiều rộng màn hình; không dùng thanh cuộn ngang.

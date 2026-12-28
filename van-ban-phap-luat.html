@@ -6,6 +6,9 @@
 <meta name="description" content="Danh mục văn bản pháp luật Trung ương và văn bản quy phạm pháp luật tỉnh Tây Ninh về thủy lợi – Tây Ninh Đất và Nước.">
 <title>Văn bản pháp luật công khai | Tây Ninh Đất và Nước</title>
 <link rel="icon" href="icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#123851;--blue:#087fb5;--blue2:#eaf4fa;--ink:#19394d;--muted:#667f8e;--line:#dce7ed;--bg:#f5f8fa;--green:#23846b;--gold:#a56a17}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1100px,calc(100% - 32px));margin:auto}
@@ -16,10 +19,31 @@
 .group{margin:24px 0}.group-head{display:flex;align-items:center;gap:10px;margin:0 0 12px}.group-head h2{font-size:19px;margin:0}.group-head .rule{height:1px;background:var(--line);flex:1}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.doc{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px;display:flex;flex-direction:column;gap:10px;min-width:0;box-shadow:0 2px 9px #153b4d08}.doc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.doc-no{font-size:12px;color:var(--blue);font-weight:750;letter-spacing:.02em}.tag{font-size:10px;background:var(--blue2);color:#176384;padding:4px 8px;border-radius:999px;white-space:nowrap}.doc h3{font-size:15px;line-height:1.5;margin:0;color:var(--ink)}.meta{font-size:11px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}.doc p{font-size:12px;color:#587282;margin:0}.doc-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:3px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:9px;padding:9px 12px;font-size:12px;font-weight:700;border:1px solid var(--blue);background:var(--blue);color:white}.btn:hover{background:#066a98;text-decoration:none}.btn.secondary{background:#fff;color:var(--blue)}.btn.secondary:hover{background:#f0f7fa}.note{background:#fff9ed;border:1px solid #f0dfbd;border-left:4px solid #c38b35;border-radius:12px;padding:14px 16px;color:#71562c;font-size:12px;margin:22px 0}.source-note{font-size:11px;color:var(--muted);margin-top:14px}.empty{display:none;background:#fff;border:1px dashed var(--line);border-radius:12px;padding:24px;text-align:center;color:var(--muted)}
 .footer{background:var(--navy);color:#dcecf2;padding:30px 0 18px}.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:24px}.footer h3{color:#fff;font-size:14px}.footer p,.footer a{font-size:12px;color:#c3d8e2}.footer-logo{width:min(270px,100%);background:#fff;padding:7px;border-radius:10px}.copyright{border-top:1px solid #ffffff2c;padding-top:13px;margin-top:22px;color:#a9c3d0;font-size:11px}
 @media(max-width:720px){.top-note{display:none}.cards{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.hero{padding:25px 0}.intro{padding:17px}.doc{padding:15px}}
+
+/* Brand wordmark: Roboto */
+.brand-lockup{display:inline-flex;align-items:center;gap:11px;min-width:0;max-width:100%;text-decoration:none!important;color:inherit}
+.brand-lockup .brand-symbol{display:block!important;width:58px!important;height:58px!important;max-width:none!important;flex:0 0 58px;object-fit:contain}
+.brand-lockup .brand-copy{display:flex;flex-direction:column;min-width:0;line-height:1.02;font-family:Roboto,Arial,sans-serif}
+.brand-lockup .brand-top{font-size:15px;font-weight:800;letter-spacing:.075em;color:#173D53;line-height:1.15}
+.brand-lockup .brand-main{display:block;font-size:clamp(21px,2.35vw,30px);font-weight:900;letter-spacing:.005em;color:#08764D;white-space:nowrap;line-height:1.05}
+.brand-lockup .brand-tagline{display:block;margin-top:4px;color:#244E6A;font-size:10px;font-weight:600;letter-spacing:.01em;line-height:1.2}
+@media(max-width:650px){.brand-lockup{gap:8px}.brand-lockup .brand-symbol{width:48px!important;height:48px!important;flex-basis:48px}.brand-lockup .brand-top{font-size:12px}.brand-lockup .brand-main{font-size:clamp(17px,5vw,22px)}.brand-lockup .brand-tagline{font-size:9px}}
+
+/* Navigation: show every function; wrap instead of horizontal scrolling */
+.nav-inner{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;gap:5px 7px!important;min-height:0!important;height:auto!important;overflow:visible!important;overflow-x:visible!important;white-space:normal!important;padding:7px 0!important}
+.nav-inner>a{display:inline-flex!important;align-items:center;justify-content:center;text-align:center;white-space:normal!important;line-height:1.25;padding:9px 11px!important;min-height:36px;border-radius:9px;flex:0 1 auto}
+.navin{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;gap:5px 18px!important;min-height:0!important;height:auto!important;overflow:visible!important;overflow-x:visible!important;white-space:normal!important;padding:7px 0!important}
+.navin>a{display:inline-flex;align-items:center;justify-content:center;white-space:normal!important;text-align:center;line-height:1.25;padding:8px 3px}
+@media(max-width:760px){.nav-inner>a{flex:1 1 calc(50% - 8px);padding:9px 7px!important;font-size:12px!important}.navin>a{padding:8px 5px}}
+@media(max-width:380px){.nav-inner>a{flex-basis:100%}}
+/* No horizontal scroll on navigation containers */
+.nav-inner,.navin{scrollbar-width:none}
+.nav-inner::-webkit-scrollbar,.navin::-webkit-scrollbar{display:none}
+
 </style>
 </head>
 <body>
-<header class="topbar"><div class="wrap top-inner"><a class="brand" href="index.html" aria-label="Tây Ninh Đất và Nước"><img src="logo.svg" alt="Tây Ninh Đất và Nước"></a><div class="top-note"><strong>Không gian thông tin độc lập</strong>Tri thức địa phương · Bản đồ · Công trình</div></div></header>
+<header class="topbar"><div class="wrap top-inner"><a class="brand brand-lockup" href="index.html" aria-label="Tây Ninh Đất và Nước"><img class="brand-symbol" src="icon.svg" alt=""><span class="brand-copy"><span class="brand-top">TÂY NINH</span><strong class="brand-main">ĐẤT VÀ NƯỚC</strong><small class="brand-tagline">Khám phá vùng đất – Kết nối nguồn nước</small></span></a><div class="top-note"><strong>Không gian thông tin độc lập</strong>Tri thức địa phương · Bản đồ · Công trình</div></div></header>
 <nav class="nav"><div class="wrap nav-inner"><a href="index.html">⌂ Trang chủ</a><a href="ban-do-cong-trinh.html">⌖ Bản đồ công trình</a><a href="index.html#kien-thuc">▤ Kiến thức thủy lợi</a><a href="index.html#xay-dung">⚒ Xây dựng và bảo trì</a><a href="index.html#tay-ninh">⌁ Khám phá Tây Ninh</a><a class="active" href="van-ban-phap-luat.html">⚖ Văn bản pháp luật</a><a href="gioi-thieu.html">Giới thiệu</a></div></nav>
 <section class="hero"><div class="wrap"><div class="crumb"><a href="index.html">Trang chủ</a> / Văn bản pháp luật công khai</div><span class="eyebrow">Thư viện tài liệu · Nguồn chính thống</span><h1>VĂN BẢN PHÁP LUẬT CÔNG KHAI</h1><p>Tổng hợp đường dẫn tra cứu văn bản pháp luật về thủy lợi ở Trung ương và địa phương. Liên kết được dẫn tới Cổng Thông tin điện tử Chính phủ và Công báo tỉnh Tây Ninh.</p></div></section>
 <main class="content"><div class="wrap">

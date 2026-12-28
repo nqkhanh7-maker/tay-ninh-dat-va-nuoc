@@ -1,0 +1,9 @@
+TÂY NINH ĐẤT VÀ NƯỚC – CẬP NHẬT GIAO DIỆN
+
+1. Đổi phần chữ thương hiệu ở đầu trang sang Roboto, hiển thị bằng HTML để bảo đảm font được tải từ Google Fonts.
+2. Giữ nguyên biểu tượng núi, mặt trời và dòng nước.
+3. Thanh điều hướng trên trang chủ, bản đồ, chi tiết công trình và thư viện pháp luật được phép tự xuống dòng.
+4. Loại bỏ cuộn ngang trên thanh điều hướng; trên màn hình nhỏ, các mục chia thành hai cột hoặc tự xuống một cột khi quá hẹp.
+5. Không thay đổi dữ liệu bản đồ, danh mục 12 văn bản pháp luật hay các liên kết nguồn hiện có.
+
+Lưu ý: Font Roboto được tải từ Google Fonts khi thiết bị có kết nối Internet. Nếu CDN không truy cập được, hệ thống dùng Arial làm font dự phòng.
