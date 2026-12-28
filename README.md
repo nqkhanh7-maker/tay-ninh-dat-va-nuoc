@@ -7,6 +7,7 @@ Website thông tin độc lập về bản đồ công trình thủy lợi, ki�
 ## Nội dung trong repository
 
 - `index.html`: trang chủ.
+- `gioi-thieu.html`: giới thiệu mục đích, nội dung, nguyên tắc thông tin và email liên hệ.
 - `ban-do-cong-trinh.html`: bản đồ tra cứu, GPS và tìm công trình lân cận.
 - `chi-tiet-cong-trinh.html`: trang hồ sơ chi tiết đối tượng.
 - `brand-guide.html`: hướng dẫn nhận diện thương hiệu.
@@ -42,3 +43,7 @@ Lớp bản đồ nền (Esri), thư viện Leaflet và dữ liệu ranh giới 
 ## Quyền sử dụng
 
 Repository này chưa kèm giấy phép mở. Không mặc nhiên hiểu rằng người khác được quyền sao chép, tái sử dụng thương hiệu, nội dung hoặc dữ liệu chỉ vì repository được công khai. Các nguồn dữ liệu/thư viện bên thứ ba vẫn theo giấy phép riêng.
+
+## Liên hệ
+
+Email góp ý và bổ sung thông tin: **nqkhanh7@gmail.com**.

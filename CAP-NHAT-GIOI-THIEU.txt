@@ -1,0 +1,15 @@
+TÂY NINH ĐẤT VÀ NƯỚC – CẬP NHẬT TRANG GIỚI THIỆU
+
+Các thay đổi:
+- Bổ sung trang gioi-thieu.html.
+- Bổ sung liên kết Giới thiệu trên thanh điều hướng trang chủ.
+- Bổ sung email liên hệ nqkhanh7@gmail.com ở chân trang và trang giới thiệu.
+- Cập nhật README.md để ghi nhận trang giới thiệu và email liên hệ.
+
+Cách cập nhật GitHub:
+1. Giải nén gói cập nhật.
+2. Sao chép toàn bộ nội dung thư mục vào thư mục repository đã clone trên máy tính.
+3. Cho phép ghi đè index.html và README.md; thêm gioi-thieu.html và CAP-NHAT-GIOI-THIEU.txt.
+4. Mở GitHub Desktop, kiểm tra thay đổi, nhập Summary: Cap nhat trang gioi thieu va email lien he.
+5. Chọn Commit to main, sau đó Push origin.
+6. Chờ GitHub Pages triển khai và kiểm tra menu Giới thiệu, email mailto.
