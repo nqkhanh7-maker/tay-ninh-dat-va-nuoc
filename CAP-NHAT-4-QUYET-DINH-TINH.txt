@@ -1,0 +1,14 @@
+CẬP NHẬT DANH MỤC VĂN BẢN PHÁP LUẬT – 28/12/2026
+
+Đã bổ sung 04 quyết định của tỉnh Tây Ninh vào nhóm “Văn bản quy phạm pháp luật của tỉnh Tây Ninh” trên van-ban-phap-luat.html.
+
+1. 124/2026/QĐ-CTUBND ngày 18/08/2026 – phân cấp thẩm quyền giao quản lý, khai thác, xử lý tài sản kết cấu hạ tầng thủy lợi và phê duyệt kế hoạch bảo trì.
+2. 118/2026/QĐ-UBND ngày 30/07/2026 – quy mô thủy lợi nội đồng.
+3. 107/2026/QĐ-UBND ngày 19/07/2026 – phạm vi vùng phụ cận đối với công trình thủy lợi.
+4. 98/2026/QĐ-UBND ngày 01/07/2026 – phân cấp quản lý công trình thủy lợi.
+
+Nguồn tra cứu chính thức cho cả 04 văn bản: Công báo tỉnh Tây Ninh (congbao.tayninh.gov.vn). Thông tin ngày ban hành, người ký và tình trạng hiệu lực được đối chiếu trên từng trang văn bản của Công báo.
+
+Tổng danh mục hiện có: 11 văn bản (01 Luật, 05 Nghị định, 01 Thông tư, 04 Quyết định của tỉnh).
+
+Khi cập nhật lên GitHub: chép đè nội dung thư mục này vào repository, sau đó Commit và Push origin.
