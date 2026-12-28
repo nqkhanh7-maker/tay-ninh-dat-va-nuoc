@@ -1,0 +1,18 @@
+CẬP NHẬT BÀI VIẾT – TÂY NINH ĐẤT VÀ NƯỚC
+
+Tệp mới:
+- bai-viet-tri-an-mo-rong.html: Trang bài viết đầy đủ.
+- assets/article-tri-an-cover.svg: Hình minh họa chủ đề dùng cho thẻ bài viết và metadata chia sẻ.
+
+Tệp đã cập nhật:
+- index.html: Bổ sung thẻ bài viết vào mục Bài viết tiêu biểu; cập nhật số lượng văn bản pháp luật từ 11 lên 12.
+- README.md: Bổ sung liên kết đến bài viết.
+
+LƯU Ý ẢNH:
+Bản HTML người gửi có tham chiếu media/image2.png, media/image7.png và media/image6.png nhưng chưa gửi kèm ba tệp ảnh này. Để tránh ảnh lỗi khi xuất bản, trang hiện dùng ba khung giữ chỗ và giữ lại chú thích tương ứng. Hãy gửi ba ảnh gốc để thay vào đúng vị trí trước hoặc sau khi xuất bản.
+
+NỘI DUNG:
+Nội dung bài viết được giữ theo bản HTML người dùng cung cấp. Hình đại diện SVG là minh họa đồ họa, không phải ảnh hiện trường. Một ghi chú biên tập được thêm ở cuối bài để phân biệt góc nhìn của tác giả với ý kiến chính thức của cơ quan công tác.
+
+CẬP NHẬT GITHUB:
+Giải nén gói cập nhật, sao chép toàn bộ nội dung bên trong vào thư mục repository hiện tại và cho phép ghi đè tệp trùng tên; sau đó Commit và Push origin bằng GitHub Desktop.

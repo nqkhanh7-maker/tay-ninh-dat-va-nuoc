@@ -59,3 +59,8 @@ Danh mục này là tập hợp liên kết tham khảo, không phải cơ sở 
 ## Cập nhật giao diện
 - Wordmark tiêu đề đầu trang dùng font Roboto, hiển thị chữ đầy đủ “TÂY NINH ĐẤT VÀ NƯỚC”.
 - Thanh điều hướng tự xuống dòng theo chiều rộng màn hình; không dùng thanh cuộn ngang.
+
+
+## Bài viết đã đăng
+
+- [Từ đại công trường Thủy điện Trị An mở rộng đến bài toán chuẩn bị đầu tư các công trình thủy lợi cấp bách tại Tây Ninh](bai-viet-tri-an-mo-rong.html) – Nguyễn Quốc Khánh, năm 2026.
