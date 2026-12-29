@@ -84,3 +84,8 @@ Website có trang `lich.html` hiển thị thời gian thực theo múi giờ `A
 - Thanh điều hướng thống nhất 10 mục, nằm trên một hàng; trên màn hình nhỏ chuyển sang biểu tượng để không cuộn ngang.
 - Đã gỡ mục điều hướng riêng “Xây dựng và bảo trì”; nội dung này được gộp trong “Kiến thức thủy lợi”.
 - Mục “Bài viết tiêu biểu” chỉ giữ bài viết về Thủy điện Trị An đã đăng tải.
+
+## Sổ tay kiến thức kỹ thuật
+- Trang giới thiệu và xem tài liệu: `so-tay-kien-thuc-ky-thuat.html`.
+- PDF gốc: `assets/tai-lieu/so-tay-huong-dan-hoan-chinh-mat-ruong-kenh-muong-noi-dong-dbs-h.pdf`.
+- Tài liệu hướng dẫn cho vùng Đồng bằng sông Hồng; các vùng khác chỉ tham khảo khi có đặc điểm tương tự và cần đối chiếu điều kiện địa phương.

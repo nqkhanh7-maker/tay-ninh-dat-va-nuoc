@@ -1,0 +1,10 @@
+CẬP NHẬT WEBSITE TÂY NINH ĐẤT VÀ NƯỚC
+
+1. Bổ sung mục Sổ tay kiến thức kỹ thuật với trang giới thiệu riêng.
+2. Đính kèm PDF gốc: Sổ tay hướng dẫn hoàn chỉnh mặt ruộng, kênh mương nội đồng cho vùng Đồng bằng sông Hồng.
+3. Trang tài liệu có nút đọc PDF, tải PDF và khung xem trực tiếp.
+4. Thẻ Sổ tay kiến thức kỹ thuật trên trang chủ đã liên kết đến trang riêng.
+5. Chuyển nút Giới thiệu lên ngay sau Trang chủ trên thanh điều hướng của các trang HTML.
+6. Giữ nguyên các bài viết, dữ liệu bản đồ, thư viện văn bản pháp luật, lịch âm dương và các tài nguyên khác.
+
+LƯU Ý PHẠM VI: Tài liệu nêu phạm vi hướng dẫn cho vùng Đồng bằng sông Hồng; các vùng khác có đặc điểm tương tự có thể sử dụng làm tài liệu tham khảo. Khi tham khảo cho Tây Ninh cần đối chiếu điều kiện địa phương và quy định kỹ thuật hiện hành.
