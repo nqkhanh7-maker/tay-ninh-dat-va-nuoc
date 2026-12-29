@@ -76,3 +76,11 @@ Website có trang `lich.html` hiển thị thời gian thực theo múi giờ `A
 
 - `bai-viet-tri-an-mo-rong.html`: bài viết Trị An mở rộng; nội dung và 03 hình ảnh được lấy từ tệp DOCX do tác giả cung cấp. Ảnh thứ hai được dùng làm ảnh đại diện trên trang chủ.
 - Ảnh bài viết: `assets/bai-viet/tri-an-mo-rong/image1.png`, `image2.png`, `image3.png`.
+
+
+## Giao diện cập nhật – 29/12/2026
+
+- Tham khảo phong cách cổng thông tin chuyên ngành: nền trắng/xám sáng, xanh lam đậm, điểm nhấn vàng cam, khối tin rõ ràng.
+- Thanh điều hướng thống nhất 10 mục, nằm trên một hàng; trên màn hình nhỏ chuyển sang biểu tượng để không cuộn ngang.
+- Đã gỡ mục điều hướng riêng “Xây dựng và bảo trì”; nội dung này được gộp trong “Kiến thức thủy lợi”.
+- Mục “Bài viết tiêu biểu” chỉ giữ bài viết về Thủy điện Trị An đã đăng tải.

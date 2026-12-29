@@ -1,0 +1,20 @@
+TÂY NINH ĐẤT VÀ NƯỚC – CẬP NHẬT GIAO DIỆN
+Ngày cập nhật: 29/12/2026
+
+1. Trang chủ chỉ còn một bài đã có nội dung trong mục “Bài viết tiêu biểu”:
+   “Từ đại công trường Thủy điện Trị An mở rộng đến bài toán chuẩn bị đầu tư các công trình thủy lợi cấp bách tại Tây Ninh”.
+2. Đã xóa các thẻ bài viết mẫu/chưa có nội dung và chức năng tìm kiếm gắn với các thẻ mẫu.
+3. Đã phối lại màu và bố cục theo hướng cổng thông tin chuyên ngành: xanh lam đậm, trắng/xám sáng, điểm nhấn vàng cam, tiêu đề phân khu rõ ràng và thẻ tin dạng danh mục. Đây là thiết kế tham khảo, không sao chép nhận diện của SIWRP.
+4. Đã bỏ mục điều hướng “Xây dựng và bảo trì”; nội dung kỹ thuật xây dựng và bảo trì được gộp vào “Kiến thức thủy lợi”.
+5. Thanh điều hướng được thống nhất trên các trang, dùng một hàng 10 mục, chia đều; trên màn hình nhỏ chỉ hiển thị biểu tượng để tránh cuộn ngang và không tự xuống hàng.
+6. Giữ nguyên nội dung bài Trị An, 3 ảnh gốc, ảnh đại diện (hình thứ hai), thư viện 12 văn bản, lịch âm dương và các tệp bản đồ.
+
+CÁCH CẬP NHẬT GITHUB
+- Giải nén ZIP.
+- Sao chép toàn bộ nội dung bên trong thư mục “tay-ninh-dat-va-nuoc-github” vào thư mục repository đã clone.
+- Chọn ghi đè tệp cũ.
+- GitHub Desktop: Commit to main, sau đó Push origin.
+
+LƯU Ý
+- Trên điện thoại, menu chỉ hiển thị biểu tượng nhưng mỗi nút vẫn có title/aria-label đầy đủ; tất cả 10 nút vẫn nằm trên cùng một hàng.
+- Một số dịch vụ bản đồ/Google Fonts bên ngoài cần Internet.

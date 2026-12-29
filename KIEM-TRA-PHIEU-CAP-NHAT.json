@@ -1,0 +1,59 @@
+{
+  "index.html": {
+    "exists": true,
+    "nav_items": 10,
+    "nav_rows_css": true,
+    "font_roboto": true,
+    "xay_dung_nav": false
+  },
+  "bai-viet-tri-an-mo-rong.html": {
+    "exists": true,
+    "nav_items": 10,
+    "nav_rows_css": true,
+    "font_roboto": true,
+    "xay_dung_nav": false
+  },
+  "ban-do-cong-trinh.html": {
+    "exists": true,
+    "nav_items": 10,
+    "nav_rows_css": true,
+    "font_roboto": true,
+    "xay_dung_nav": false
+  },
+  "chi-tiet-cong-trinh.html": {
+    "exists": true,
+    "nav_items": 10,
+    "nav_rows_css": true,
+    "font_roboto": true,
+    "xay_dung_nav": false
+  },
+  "lich.html": {
+    "exists": true,
+    "nav_items": 10,
+    "nav_rows_css": true,
+    "font_roboto": true,
+    "xay_dung_nav": false
+  },
+  "van-ban-phap-luat.html": {
+    "exists": true,
+    "nav_items": 10,
+    "nav_rows_css": true,
+    "font_roboto": true,
+    "xay_dung_nav": false
+  },
+  "gioi-thieu.html": {
+    "exists": true,
+    "nav_items": 10,
+    "nav_rows_css": true,
+    "font_roboto": true,
+    "xay_dung_nav": false
+  },
+  "home_article_cards": 1,
+  "home_only_trian_card": true,
+  "home_has_search": false,
+  "home_has_placeholder": false,
+  "home_construction_nav_text": false,
+  "featured_image_is_image2": true,
+  "og_image_is_image2": true,
+  "three_original_images_present": true
+}
